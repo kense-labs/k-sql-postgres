@@ -1,0 +1,8 @@
+{
+  "scope": "PostgreSQL v3 StartupMessage 与 AuthenticationOk、ReadyForQuery 握手。只支持可信本地模拟对端，无密码认证、TLS 或 SQL 执行。",
+  "domain": "认证类型、事务状态和包截断组合。",
+  "mutant": [
+    "            if authed || n != 8 || data[p + 5] != 0 || data[p + 6] != 0 || data[p + 7] != 0 || data[p + 8] != 0 { return -1; } authed = true; }",
+    "            if authed || n != 8 || data[p + 5] != 1 || data[p + 6] != 0 || data[p + 7] != 0 || data[p + 8] != 0 { return -1; } authed = true; }"
+  ]
+}
