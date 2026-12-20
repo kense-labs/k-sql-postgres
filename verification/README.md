@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `d9fceb871399d74eeb3609ff63273514d48db233`，工具 `k v0.2.2-1-gad64ed9-dirty (runtime 2f7840622c2e)`
+- 实现提交 `d9fceb871399d74eeb3609ff63273514d48db233`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为PostgreSQL v3 StartupMessage 与 AuthenticationOk、ReadyForQuery 握手。只支持可信本地模拟对端，无密码认证、TLS 或 SQL 执行。
 - [独立判据及枚举](model.k) 生成 64 个观察值，期望为真的有 1 个，为假的有 63 个。
 - 输入边界为认证类型、事务状态和包截断组合。
