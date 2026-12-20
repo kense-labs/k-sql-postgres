@@ -1,6 +1,6 @@
 package {
     name = "sql_postgres"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0602 K 关系数据库驱动 (数据与存储 / 关系数据库)"
